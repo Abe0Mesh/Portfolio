@@ -45,15 +45,18 @@ export const projects: Project[] = [
   {
     name: "Yenesow",
     summary:
-      "An AI mobile app on the Apple App Store that helps people stay connected with their friends.",
-    role: "Architected the Node.js REST API and PostgreSQL schema to track per-contact outreach cadences, feeding relationship history into AWS Bedrock to generate personal check-in prompts instead of generic templates. Containerized and deployed the backend on AWS ECS with teammates using Git, CI/CD, and Docker, debugging live production edge cases reported by early App Store users.",
+      "An iOS contact reminder app on the Apple App Store that helps people stay connected with their friends.",
+    role: "Bridged native Swift APNs modules in React Native to schedule background push notifications, and built Node.js and Express REST APIs with PostgreSQL, JWT token rotation, and AWS Bedrock AI to secure user logs and generate personalized outreach messages. Containerized backend microservices with Docker on AWS ECS (Fargate), configuring CI/CD pipelines and ALB health checks to block faulty deployments from reaching live users.",
     tech: [
       "TypeScript",
       "React Native",
+      "Swift",
       "Node.js",
+      "Express",
       "PostgreSQL",
+      "JWT",
       "AWS Bedrock",
-      "AWS ECS",
+      "AWS ECS (Fargate)",
       "Docker",
     ],
     links: [
@@ -66,18 +69,18 @@ export const projects: Project[] = [
   {
     name: "Jan's Line",
     summary:
-      "A web app that calculates live bar wait times from crowdsourced student check-ins.",
-    role: "Built the full-stack web app in React, Next.js, and TypeScript, backed by a Node.js and Express REST API with PostgreSQL on Amazon RDS. Implemented an OOP consensus engine with median outlier rejection and exponential decay to calculate live crowd estimates, verified with Vitest suites and optimized with pg.Pool connection pooling.",
+      "A web app that uses crowdsourced check-ins to render live bar wait times.",
+    role: "Built the full-stack web app in Next.js, React, TypeScript, and Tailwind CSS, backed by Node.js and Express REST APIs with PostgreSQL on Amazon RDS. Engineered a TypeScript time-decay algorithm with median outlier rejection to eliminate false wait reports, verified with Vitest suites and backed by connection pooling to sustain concurrent requests during peak hours.",
     tech: [
-      "React",
       "Next.js",
+      "React",
       "TypeScript",
+      "Tailwind CSS",
       "Node.js",
       "Express",
       "PostgreSQL",
       "AWS RDS",
       "Vitest",
-      "Vercel",
     ],
     links: [
       { label: "Live Site", href: "https://jansline.abemeshesha.com" },
@@ -111,7 +114,7 @@ export const moreProjects: Project[] = [
   {
     name: "AbePL",
     summary:
-      "A dynamically typed programming language and tree-walk interpreter built from scratch in Java, featuring a lexical scanner, recursive-descent parser, nested lexical scoping, control flow, and first-class functions.",
+      "A dynamically typed programming language and AST interpreter built from scratch in Java, featuring a lexical scanner, recursive-descent parser, lexical scoping, closures, and first-class functions, with edge cases and error handling validated via JUnit 5.",
     tech: [
       "Java",
       "Recursive-Descent Parser",
@@ -156,9 +159,8 @@ export const experience: ExperienceEntry[] = [
     org: "Gonzaga University",
     dates: "Aug 2026 – Present",
     points: [
-      "Taught students how to write Python code using object-oriented programming, data structures, and algorithms.",
-      "Graded projects using unit testing, debugging, and code reviews to help students fix bugs.",
-      "Applied weekly professor feedback to improve grading rubrics and student tutoring.",
+      "Taught students how to write and debug Python code using Object-Oriented Programming (OOP) and Linux shell commands to build independent problem-solving skills.",
+      "Coordinated weekly with the course professor, identifying recurring student programming errors to design new assignments and target core conceptual weaknesses.",
     ],
   },
   {
@@ -166,9 +168,9 @@ export const experience: ExperienceEntry[] = [
     org: "University of Hawaii Hilo",
     dates: "Jun 2026 – Jul 2026",
     points: [
-      "Developed a Python AI coding assistant using OOP and PyTest that filters noisy LLM suggestions to help developers write software faster.",
-      "Engineered a web code editor with Flask, JavaScript, HTML, and CSS, plus REST API endpoints that record live developer interactions.",
-      "Collaborated with engineers using Git, continuous integration, and Docker, acting on supervisor code reviews to improve the filtering.",
+      "Engineered an interactive web code editor using Flask, JavaScript, HTML, CSS, and REST APIs to capture user behavior and track AI suggestion acceptance.",
+      "Developed a Python AI coding assistant with GPT-4, Claude 3, and Llama 3 APIs, adapting suggestion timing to user acceptance to reduce time spent editing or deleting AI code.",
+      "Collaborated with engineers in an Agile workflow using Git, CI/CD, Linux, and Docker, incorporating supervisor code reviews to eliminate bugs and improve suggestion filtering.",
     ],
   },
 ];
